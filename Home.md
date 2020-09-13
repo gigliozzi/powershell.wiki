@@ -1,4 +1,4 @@
-#Welcome to the powershell wiki!
+# Bem-vindo ao Powershell wiki!
 
 Ao longo de 2 anos, fiz vários scripts que me auxiliaram na administração do Active Directory (AD). Desde de uma simples consultas a coisas mais elaboradas que consumiram bastante do meu tempo e me ajudaram a aprimorar meus conhecimentos em lógica de programação. Como dizem por aí: "quem aprende a programar numa linguagem aprendeu em todas." Nessa breve trajetória, pesquisei muito e mesmo assim há muito para pesquisar.
 
