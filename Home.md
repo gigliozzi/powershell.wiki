@@ -9,3 +9,5 @@ As descrições se referem ao nome do arquivo. (Ex: relatório-AD.ps1)
 ### Extração de um relatório do AD
 
 Há muito o que fazer ainda mas em breve espero ter toda a documentação concluída. 👍 
+
+<script id="asciicast-MEAkHcmFERi8RLeBJOgVLiUu6" src="https://asciinema.org/a/MEAkHcmFERi8RLeBJOgVLiUu6.js" async></script>
