@@ -10,4 +10,4 @@ As descrições se referem ao nome do arquivo. (Ex: relatório-AD.ps1)
 
 Há muito o que fazer ainda mas em breve espero ter toda a documentação concluída. 👍 
 
-<a href="https://asciinema.org/a/MEAkHcmFERi8RLeBJOgVLiUu6" target="_blank"><img src="https://asciinema.org/a/MEAkHcmFERi8RLeBJOgVLiUu6.svg" /></a>
+<script id="asciicast-MEAkHcmFERi8RLeBJOgVLiUu6" src="https://asciinema.org/a/MEAkHcmFERi8RLeBJOgVLiUu6.js" async></script>
